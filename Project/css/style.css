@@ -1,10 +1,20 @@
-.head .bg-body {
-    background-color: #072e55;
+.bg-1 {
+    background-color: #0b2239;
+    font-size: 0.9rem;
 }
 
-.sticky-top {
-   position: sticky;
+.text-teal {
+    color: #20c997;
+}
 
+.head a:hover {
+    text-decoration: underline !important;
+}
+.sticky-top {
+    position: sticky;
+    padding: 30px;
+    background-color: white;
+    border: 1px solid #ddd;
 }
 
 .nav-item-list {
@@ -12,7 +22,440 @@
 }
 
 .body {
-    background-color: rgb(145, 191, 235);
-    padding-top: 30px;
+    background-color: #e2ebf7;
+    padding-top: 100px;
 }
 
+.small-text-body {
+    display: flex;
+    justify-content: center;
+    color: #0c61b6;
+    font-weight: 600;
+}
+
+.color-text {
+    color: #0c61b6;
+}
+
+h1 {
+    font-size: 100px;
+    text-align: center;
+}
+
+.title-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-sizing: border-box;
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+p {
+    font-size: 20px;
+    text-align: center;
+}
+
+.btn-function {
+    display: flex;
+    justify-content: center;
+    box-sizing: border-box;
+    background-color: white;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.goup-list {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.filter-box:hover {
+    background-color: #e2ebf7;
+}
+
+.body-text {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.font-weight-text {
+    font-weight: 600;
+}
+
+.icon {
+    color: green;
+}
+
+.infm-text {
+    color: #64748b;
+}
+
+.infm-phone:link {
+    text-decoration: none;
+}
+
+.infm-phone:hover {
+    text-decoration: underline;
+}
+
+.card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-img-small {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+ align-items: 
+
+}
+
+.btn-icon {
+    font-size: 40px;
+}
+
+.img {
+    border-radius: 30px;
+}
+
+.filer-card:hover {
+    color: #0000ff;
+}
+
+.different-bg {
+    padding: 30px 0 50px;
+    background-color: white;
+}
+
+.circle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #e2ebf7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.img-health {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    max-height: 360px;
+    max-width: 636px;
+}
+
+.text-health {
+    padding: 22px 22px 48px;
+}
+
+.btn-circle {
+    color: #0c61b6;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 1px solid #0c61b6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+  .doctor-carousel-full {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 16px;
+    padding-right: 16px;
+    box-sizing: border-box;
+  }
+
+  .f-profile .f-carousel__viewport {
+    overflow: hidden;
+  }
+
+
+  .f-profile .f-carousel__slide {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+  }
+
+  @media (min-width: 576px) {
+    .f-profile .f-carousel__slide {
+      width: 50%;
+    }
+  }
+
+  @media (min-width: 992px) {
+    .f-profile .f-carousel__slide {
+      width: 25%;
+    }
+  }
+
+  @media (min-width: 1400px) {
+    .f-profile .f-carousel__slide {
+      width: 16.666%; 
+    }
+  }
+
+
+  .doctor-card {
+    border: 1px solid #e5e9f0;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .doctor-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+  }
+
+  .doctor-avatar-wrap {
+    width: 112px;
+    height: 112px;
+    background-color: #eef4fb;
+    border: 1px solid #dce7f5;
+  }
+
+  .doctor-specialty {
+    color: #2563eb;
+    font-size: 0.95rem;
+  }
+
+  .availability-pill {
+    background-color: #eef9f5;
+    color: #0f766e;
+  }
+
+  .dot-wrap {
+    width: 14px;
+    height: 14px;
+    background-color: rgba(16, 185, 129, 0.2);
+  }
+
+  .dot-core {
+    width: 7px;
+    height: 7px;
+    background-color: #10b981;
+  }
+
+  
+  .stats-navy-section {
+  background: radial-gradient(circle at 85% 20%, #132c54 0%, #091830 55%, #071326 100%);
+  padding: 100px 0!important;
+}
+
+.stats-eyebrow {
+  letter-spacing: 0.14em;
+  color: #6ea8fe;
+}
+
+.stats-title {
+  letter-spacing: -0.02em;
+}
+
+.stats-desc {
+  color: #cbd5e1;
+  font-size: 1.05rem;
+  line-height: 1.55;
+  text-align: left;
+margin-top: 0!important;
+}
+
+.stats-wave-divider svg {
+  width: 100%;
+  height: 36px;
+  display: block;
+}
+
+.stat-number {
+  font-size: clamp(2.5rem, 4.2vw, 3.75rem);
+  letter-spacing: -0.03em;
+  color: #ffffff;
+}
+
+.stat-rating {
+  color: #26c296;
+}
+
+.stat-label {
+  color: #94a3b8;
+  font-size: 0.92rem;
+}
+
+.steps-timeline {
+    padding: 90px 0 100px;
+}
+
+.steps-connector-svg {
+    position: absolute;
+    top: 90px;              /* bằng padding-top của .steps-timeline */
+    left: 0;
+    width: 100%;
+    height: 104px;          /* bằng chiều cao badge */
+    pointer-events: none;
+    z-index: 1;
+}
+
+.step-badge-outer {
+    width: 104px;
+    height: 104px;
+    border: 4px solid #e2ebf7;
+    background-color: #ffffff;
+}
+
+.step-badge-inner {
+    width: 82px;
+    height: 82px;
+    background-color: #f8fafc;
+    color: #0f294a;
+    font-size: 2rem;
+}
+
+.step-badge-active {
+    border-color: #bceee0;
+}
+
+.step-badge-inner-active {
+    background-color: #20c997;
+    color: #ffffff;
+}
+
+.step-label {
+    letter-spacing: 0.12em;
+    color: #0d6efd;
+}
+
+
+/* Cột trái */
+.telehealth-media {
+    max-width: 540px;
+    padding-right: 48px; /* Chừa khoảng để điện thoại nhô sang phải giống mẫu */
+}
+
+.sofa-photo {
+    height: 360px;
+}
+
+.phone-mockup {
+    width: 215px;
+    height: 390px;
+    right: 0;
+    bottom: -24px;
+    border: 6px solid #0b192c;
+    background-color: #162232;
+}
+
+.doctor-photo {
+    object-position: center top;
+}
+
+.phone-top-bar {
+    background: linear-gradient(to bottom, rgba(11, 25, 44, 0.72), rgba(11, 25, 44, 0));
+}
+
+.call-dot {
+    width: 8px;
+    height: 8px;
+    background-color: #20c997;
+    display: inline-block;
+}
+
+.pip-tile {
+    width: 58px;
+    height: 58px;
+    top: 48px;
+    right: 12px;
+}
+
+.phone-controls {
+    background: linear-gradient(to top, rgba(11, 25, 44, 0.78), rgba(11, 25, 44, 0));
+}
+
+.ctrl-btn {
+    width: 36px;
+    height: 36px;
+    background-color: rgba(255, 255, 255, 0.25);
+    color: #ffffff;
+    font-size: 0.9rem;
+    backdrop-filter: blur(4px);
+}
+
+.ctrl-btn:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+}
+
+.ctrl-end {
+    background-color: #e04f5f;
+}
+
+.ctrl-end:hover {
+    background-color: #c93d4d;
+}
+
+/* Cột phải */
+.telehealth-eyebrow {
+    color: #2b6cb0;
+    letter-spacing: 0.14em;
+}
+
+.telehealth-title {
+    color: #0b192c;
+    font-size: clamp(2.2rem, 3.8vw, 3.25rem);
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+}
+
+.telehealth-lead {
+    color: #4a5568;
+    font-size: 1.02rem;
+    line-height: 1.6;
+    max-width: 470px;
+}
+
+.feature-icon {
+    width: 32px;
+    height: 32px;
+    background-color: #e1ebf7;
+    color: #2b6cb0;
+    font-size: 0.9rem;
+}
+
+.btn-telehealth {
+    background-color: #245696;
+    border-color: #245696;
+    color: #ffffff;
+}
+
+.btn-telehealth:hover,
+.btn-telehealth:focus {
+    background-color: #1b4376;
+    border-color: #1b4376;
+    color: #ffffff;
+}
+
+/* Mobile chỉnh gọn lại cho không bị tràn ngang */
+@media (max-width: 575.98px) {
+    .telehealth-media {
+        padding-right: 0;
+        padding-bottom: 64px;
+    }
+
+    .sofa-photo {
+        height: 260px;
+    }
+
+    .phone-mockup {
+        width: 175px;
+        height: 310px;
+        right: 12px;
+        bottom: 0;
+    }
+}

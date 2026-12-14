@@ -7,17 +7,33 @@
     <title>My Website</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.css">
     <link rel="stylesheet" href="css/style.css">
 
 </head>
 
 <body>
     <div class="head">
-        <nav class="navbar bg-body">
-            <div class="container">
-                <a class="navbar-brand" href="#">
-                    <img src="/docs/5.3/assets/brand/bootstrap-logo.svg" alt="Bootstrap" width="30" height="24">
-                </a>
+        <nav class="navbar bg-1 py-2">
+            <div class="container d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div class="d-flex align-items-center gap-3">
+                    <a href="#" class="text-white text-decoration-none d-flex align-items-center gap-2">
+                        <i class="bi bi-person-circle text-teal"></i>
+                        <span>Patient Portal</span>
+                    </a>
+                    <div class="vr text-white-50"></div>
+                    <a href="#" class="text-white text-decoration-none">Pay a Bill</a>
+                    <div class="vr text-white-50"></div>
+                    <a href="#" class="text-white text-decoration-none">Careers</a>
+                </div>
+                <div class="d-flex align-items-center gap-3 text-white">
+                    <span>Emergency? Call 911</span>
+                    <div class="vr text-white-50"></div>
+                    <a href="tel:6145550199" class="text-white text-decoration-none d-flex align-items-center gap-2">
+                        <i class="bi bi-telephone text-teal"></i>
+                        <span>Nurse Line (614) 555-0199</span>
+                    </a>
+                </div>
             </div>
         </nav>
     </div>
@@ -39,7 +55,7 @@
                         </li>
                         <li class="nav-item-list dropdown">
                             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                Dropdown
+                                Specialties
                             </a>
                             <ul class="dropdown-menu">
                                 <li><a class="dropdown-item" href="#">Action</a></li>
@@ -51,11 +67,11 @@
                             </ul>
                         </li>
                         <li class="nav-item-list">
-                            <a class="nav-link" href="#">Link</a>
+                            <a class="nav-link" href="#">Find a Doctor</a>
                         </li>
                         <li class="nav-item-list dropdown">
                             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                Dropdown
+                                Patients
                             </a>
                             <ul class="dropdown-menu">
                                 <li><a class="dropdown-item" href="#">Action</a></li>
@@ -67,28 +83,800 @@
                             </ul>
                         </li>
                         <li class="nav-item-list">
-                            <a class="nav-link" href="#">Link</a>
+                            <a class="nav-link" href="#">Locations</a>
                         </li>
                         <li class="nav-item-list">
-                            <a class="nav-link" href="#">Link</a>
+                            <a class="nav-link" href="#">Health Library</a>
                         </li>
                         <li class="nav-item-list">
-                            <a class="nav-link" href="#">Link</a>
+                            <a class="nav-link" href="#">Contact</a>
                         </li>
                     </ul>
                     <button class="btn btn-outline-success" type="button">
                         <i class="fa-solid fa-grip-vertical"></i>
                     </button>
-                    <button class="btn btn-outline-success" type="button">Search</button>
+                    <button class="btn btn-outline-success" type="button">Book an Appointment</button>
                 </div>
             </nav>
         </div>
         </nav>
     </header>
+
     <div class="body">
         <div class="container">
-            <p>jhsbj</p>
-            <h2>Welcome to Our Website</h2>
+            <div class="small-text-body">
+                <div class="d-flex gap-2">
+                    <div><i class="fa-solid fa-location-dot"></i></div>
+                    <div>Columbus</div>
+                    <div><span class="text-quaternary-ink" aria-hidden="true">·</span></div>
+                    <div>3 locations</div>
+                    <div><span class="text-quaternary-ink" aria-hidden="true">·</span></div>
+                    <div>12 specialties</div>
+                </div>
+            </div>
+            <div class="title-body">
+                <h1>Care that fits your <span class="color-text">week.</span></h1>
+
+                <p>Primary care, specialists and same-day sick visits, close to home. Pick what you need and see the
+                    first open time.</p>
+            </div>
+
+            <div class="container my-4">
+                <div class="goup-list">
+                    <form class="bg-white rounded-4 shadow-sm border p-2">
+                        <div class="row g-2 align-items-center">
+                            <div class="col-12 col-lg">
+                                <label class="filter-box d-block w-100 rounded-4 px-3 py-2 mb-0">
+                                    <span class="d-block small text-secondary mb-1">Specialty</span>
+                                    <select class="form-select border-0 shadow-none p-0 fw-semibold text-dark bg-transparent">
+                                        <option selected>Primary Care</option>
+                                        <option value="1">Dermatology</option>
+                                        <option value="2">Pediatrics</option>
+                                    </select>
+                                </label>
+                            </div>
+                            <div class="col-12 col-lg">
+                                <label class="filter-box d-block w-100 rounded-4 px-3 py-2 mb-0">
+                                    <span class="d-block small text-secondary mb-1">Location</span>
+                                    <select class="form-select border-0 shadow-none p-0 fw-semibold text-dark bg-transparent">
+                                        <option selected>Any Location</option>
+                                        <option value="1">Downtown</option>
+                                        <option value="2">Westside</option>
+                                    </select>
+                                </label>
+                            </div>
+                            <div class="col-12 col-lg">
+                                <label class="filter-box d-block w-100 rounded-4 px-3 py-2 mb-0">
+                                    <span class="d-block small text-secondary mb-1">When</span>
+                                    <select class="form-select border-0 shadow-none p-0 fw-semibold text-dark bg-transparent">
+                                        <option selected>This Week</option>
+                                        <option value="1">Today</option>
+                                        <option value="2">Next Week</option>
+                                    </select>
+                                </label>
+                            </div>
+                            <div class="col-12 col-lg-auto">
+                                <button type="submit" class="filter-box btn btn-primary btn-lg w-100 rounded-4 px-4 py-3 fw-semibold" style="background-color: #1c4b94; border-color: #1c4b94;">
+                                    Find Appointments →
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                    <div class="body-text">
+                        <div class="d-flex gap-2">
+                            <div class="icon"><i class="fa-regular fa-circle-dot"></i></div>
+                            <div class="infm-text">Next available:</div>
+                            <div>
+                                <span class="font-weight-text">Today, 3:40 pm</span>
+                                <span class="text-quaternary-ink" aria-hidden="true">·</span>
+                            </div>
+                            <div class="infm-text">Downtown</div>
+
+                            <a class="infm-phone" href="#">
+                                <i class="fa-solid fa-phone"></i>
+                                <span>Perfect to phone</span>
+                                <span>(614) 555-0110</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="container py-5">
+                <div class="row align-items-end">
+                    <div class="col-12 col-md-4">
+                        <div class="card-style">
+                            <a href="#" class="service-card card border-0 rounded-4 overflow-hidden shadow-sm text-decoration-none position-relative">
+                                <img src="https://www.okler.net/previews/framo/1.0.0/assets/media/demos/medical-clinic-1/mc1-hero-doctor.jpg" class="card-img-small" alt="Primary Care">
+
+                                <div class="card-img-overlay d-flex flex-column justify-content-end p-3">
+                                    <div class="service-info bg-white rounded-4 p-3 d-flex align-items-center justify-content-between gap-2">
+                                        <div class="filer-card">
+                                            <h5 class="fw-bold text-dark mb-1 fs-6">Primary Care</h5>
+                                            <div class="small text-secondary d-flex align-items-center gap-1">
+                                                <div class="icon"><i class="fa-regular fa-circle-dot"></i></div>
+                                                <span>Next available: Today</span>
+                                            </div>
+                                        </div>
+                                        <span class="btn-icon action-btn d-flex align-items-center justify-content-center">
+                                            <i class="fa-solid fa-square-arrow-up-right"></i>
+                                        </span>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+
+                    <div class="col-12 col-md-4">
+                        <div class="card-style">
+                            <a href="#" class="service-card card border-0 rounded-4 overflow-hidden shadow-sm text-decoration-none position-relative">
+                                <img src="https://www.okler.net/previews/framo/1.0.0/assets/media/demos/medical-clinic-1/mc1-hero-telehealth.jpg" class="card-img" alt="Telehealth">
+
+                                <div class="card-img-overlay d-flex flex-column justify-content-end p-3">
+                                    <div class="service-info bg-white rounded-4 p-3 d-flex align-items-center justify-content-between gap-2">
+                                        <div class="filer-card">
+                                            <h5 class="fw-bold text-dark mb-1 fs-6">Telehealth</h5>
+                                            <div class="small text-secondary">$79 self-pay video visit</div>
+                                        </div>
+                                        <span class="btn-icon action-btn d-flex align-items-center justify-content-center">
+                                            <i class="fa-solid fa-square-arrow-up-right"></i>
+                                        </span>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+
+                    <div class="col-12 col-md-4">
+                        <div class="card-style">
+                            <a href="#" class="service-card card border-0 rounded-4 overflow-hidden shadow-sm text-decoration-none position-relative">
+                                <img src="https://www.okler.net/previews/framo/1.0.0/assets/media/demos/medical-clinic-1/mc1-hero-reception.jpg" class="card-img-small" alt="Walk-In Sick Visits">
+                                <div class="card-img-overlay d-flex flex-column justify-content-end p-3">
+                                    <div class="service-info bg-white rounded-4 p-3 d-flex align-items-center justify-content-between gap-2">
+                                        <div class="filer-card">
+                                            <h5 class="fw-bold text-dark mb-1 fs-6">Walk-In Sick Visits</h5>
+                                            <div class="small text-secondary">3 clinics, Mon–Sat</div>
+                                        </div>
+                                        <span class="btn-icon action-btn d-flex align-items-center justify-content-center">
+                                            <i class="fa-solid fa-square-arrow-up-right"></i>
+                                        </span>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="different-bg">
+            <div class="container my-4">
+                <div class="quick-action-bar bg-white rounded-4 border p-3 p-lg-4">
+                    <div class="row g-3 g-lg-4 row-cols-1 row-cols-sm-2 row-cols-lg-5 align-items-center">
+
+                        <div class="col">
+                            <a href="#" class="quick-item d-flex align-items-center gap-3 text-decoration-none p-2 rounded-3">
+                                <span class="circle">
+                                    <i class="fa-regular fa-calendar-plus"></i>
+                                </span>
+                                <div class="min-w-0">
+                                    <div class="fw-bold text-dark lh-sm mb-1">Book a Visit</div>
+                                    <div class="small text-secondary text-truncate">Online in a minute</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col">
+                            <a href="#" class="quick-item d-flex align-items-center gap-3 text-decoration-none p-2 rounded-3">
+                                <span class="circle">
+                                    <i class="fa-solid fa-stethoscope"></i>
+                                </span>
+                                <div class="min-w-0">
+                                    <div class="fw-bold text-dark lh-sm mb-1">Find a Doctor</div>
+                                    <div class="small text-secondary text-truncate">Search by name</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col">
+                            <a href="#" class="quick-item d-flex align-items-center gap-3 text-decoration-none p-2 rounded-3">
+                                <span class="circle">
+                                    <i class="fa-solid fa-video"></i>
+                                </span>
+                                <div class="min-w-0">
+                                    <div class="fw-bold text-dark lh-sm mb-1">Telehealth</div>
+                                    <div class="small text-secondary text-truncate">Video from home</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col">
+                            <a href="#" class="quick-item d-flex align-items-center gap-3 text-decoration-none p-2 rounded-3">
+                                <span class="circle">
+                                    <i class="fa-solid fa-eye-dropper"></i>
+                                </span>
+                                <div class="min-w-0">
+                                    <div class="fw-bold text-dark lh-sm mb-1">Lab Results</div>
+                                    <div class="small text-secondary text-truncate">In the patient portal</div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col">
+                            <a href="#" class="quick-item d-flex align-items-center gap-3 text-decoration-none p-2 rounded-3">
+                                <span class="circle">
+                                    <i class="fa-regular fa-credit-card"></i>
+                                </span>
+                                <div class="min-w-0">
+                                    <div class="fw-bold text-dark lh-sm mb-1">Pay a Bill</div>
+                                    <div class="small text-secondary text-truncate">Online or by phone</div>
+                                </div>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
+
+    <div class="body">
+        <section class="specialties-intro py-5">
+            <div class="container py-2">
+                <div class="row gy-4 align-items-end justify-content-between">
+                    <div class="col-12 col-lg-7">
+                        <div class="eyebrow-label text-uppercase fw-semibold small mb-2">SPECIALTIES</div>
+                        <h2 class="display-4 fw-normal text-dark lh-1 mb-0">
+                            Twelve specialties,<br>
+                            <strong class="fw-bold">one chart.</strong>
+                        </h2>
+                    </div>
+
+                    <div class="col-12 col-lg-5 d-flex flex-column align-items-lg-end text-lg-end">
+                        <p class="text-secondary mb-3" style="max-width: 390px;">
+                            Your primary doctor and your specialists read the same record, so nobody asks you twice.
+                        </p>
+                        <a href="#all-specialties" class="btn btn-outline-primary rounded-3 px-4 py-2 fw-semibold specialty-outline-btn">
+                            All Specialties
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="specialty-section py-5">
+            <div class="container">
+                <div class="row g-4 align-items-stretch mb-4">
+
+                    <div class="col-12 col-lg-6">
+                        <a href="#specialty-featured" class="hero-specialty-card card border-0 rounded-4 overflow-hidden text-decoration-none position-relative h-100">
+                            <img src="https://www.okler.net/previews/framo/1.0.0/assets/media/demos/medical-clinic-1/mc1-care-plan.webp" class="img-health" alt="Same-week specialist visits">
+                            <div class="card-img-overlay d-flex flex-column justify-content-end p-4">
+                                <div class="featured-pill bg-white rounded-3 px-3 py-2 d-inline-flex align-items-center gap-2 align-self-start shadow-sm">
+                                    <div class="icon"><i class="fa-regular fa-circle-dot"></i></div>
+                                    <span class="small fw-semibold text-dark">Same-week specialist visits</span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+
+                    <div class="col-12 col-lg-6">
+                        <div class="row g-4 row-cols-1 row-cols-sm-2 h-100">
+                            <div class="col">
+                                <a href="#primary-care" class="text-health spec-card card bg-white border-0 rounded-4 h-100 text-decoration-none">
+                                    <div class="spec-icon mb-3"><i class="fa-solid fa-stethoscope"></i></div>
+                                    <div class="fw-bold text-dark fs-5 mb-1">Primary Care</div>
+                                    <div class="text-secondary small">Checkups, sick visits, referrals</div>
+                                </a>
+                            </div>
+
+                            <div class="col">
+                                <a href="#cardiology" class="text-health spec-card card bg-white border-0 rounded-4 h-100 text-decoration-none">
+                                    <div class="spec-icon mb-3"><i class="fa-regular fa-heart"></i></div>
+                                    <div class="fw-bold text-dark fs-5 mb-1">Cardiology</div>
+                                    <div class="text-secondary small">Heart and blood pressure</div>
+                                </a>
+                            </div>
+
+                            <div class="col">
+                                <a href="#dermatology" class="text-health spec-card card bg-white border-0 rounded-4 h-100 text-decoration-none">
+                                    <div class="spec-icon mb-3"><i class="fa-solid fa-droplet"></i></div>
+                                    <div class="fw-bold text-dark fs-5 mb-1">Dermatology</div>
+                                    <div class="text-secondary small">Skin checks and conditions</div>
+                                </a>
+                            </div>
+
+                            <div class="col">
+                                <a href="#orthopedics" class="text-health spec-card card bg-white border-0 rounded-4 h-100 text-decoration-none">
+                                    <div class="spec-icon mb-3"><i class="fa-solid fa-bone"></i></div>
+                                    <div class="fw-bold text-dark fs-5 mb-1">Orthopedics</div>
+                                    <div class="text-secondary small">Joints, bones and backs</div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="row g-4 row-cols-1 row-cols-sm-2 row-cols-lg-4">
+                    <div class="col">
+                        <a href="#womens-health" class="text-health spec-card card bg-white border-0 rounded-4 h-100 text-decoration-none">
+                            <div class="spec-icon mb-3"><i class="fa-solid fa-venus"></i></div>
+                            <div class="fw-bold text-dark fs-5 mb-1">Women's Health</div>
+                            <div class="text-secondary small">From first visit to menopause</div>
+                        </a>
+                    </div>
+
+                    <div class="col">
+                        <a href="#pediatrics" class="text-health spec-card card bg-white border-0 rounded-4 h-100 text-decoration-none">
+                            <div class="spec-icon mb-3"><i class="fa-regular fa-face-smile"></i></div>
+                            <div class="fw-bold text-dark fs-5 mb-1">Pediatrics</div>
+                            <div class="text-secondary small">Newborns to age 18</div>
+                        </a>
+                    </div>
+
+                    <div class="col">
+                        <a href="#gastroenterology" class="text-health spec-card card bg-white border-0 rounded-4 h-100 text-decoration-none">
+                            <div class="spec-icon mb-3"><i class="fa-solid fa-capsules"></i></div>
+                            <div class="fw-bold text-dark fs-5 mb-1">Gastroenterology</div>
+                            <div class="text-secondary small">Digestion and screenings</div>
+                        </a>
+                    </div>
+
+                    <div class="col">
+                        <a href="#behavioral-health" class="text-health spec-card card bg-white border-0 rounded-4 h-100 text-decoration-none">
+                            <div class="spec-icon mb-3"><i class="fa-regular fa-comments"></i></div>
+                            <div class="fw-bold text-dark fs-5 mb-1">Behavioral Health</div>
+                            <div class="text-secondary small">Therapy and psychiatry</div>
+                        </a>
+                    </div>
+
+                    <div class="col">
+                        <a href="#endocrinology" class="text-health spec-card card bg-white border-0 rounded-4 h-100 text-decoration-none">
+                            <div class="spec-icon mb-3"><i class="fa-solid fa-flask"></i></div>
+                            <div class="fw-bold text-dark fs-5 mb-1">Endocrinology</div>
+                            <div class="text-secondary small">Diabetes and thyroid</div>
+                        </a>
+                    </div>
+
+                    <div class="col">
+                        <a href="#neurology" class="text-health spec-card card bg-white border-0 rounded-4 h-100 text-decoration-none">
+                            <div class="spec-icon mb-3"><i class="fa-solid fa-brain"></i></div>
+                            <div class="fw-bold text-dark fs-5 mb-1">Neurology</div>
+                            <div class="text-secondary small">Headaches, nerves, sleep</div>
+                        </a>
+                    </div>
+
+                    <div class="col">
+                        <a href="#allergy" class="text-health spec-card card bg-white border-0 rounded-4 h-100 text-decoration-none">
+                            <div class="spec-icon mb-3"><i class="fa-solid fa-seedling"></i></div>
+                            <div class="fw-bold text-dark fs-5 mb-1">Allergy</div>
+                            <div class="text-secondary small">Testing and treatment</div>
+                        </a>
+                    </div>
+
+                    <div class="col">
+                        <a href="#sports-medicine" class="text-health spec-card card bg-white border-0 rounded-4 p-4 h-100 text-decoration-none">
+                            <div class="spec-icon mb-3"><i class="fa-solid fa-person-running"></i></div>
+                            <div class="fw-bold text-dark fs-5 mb-1">Sports Medicine</div>
+                            <div class="text-secondary small">Injuries and return to play</div>
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+    <div class="different-bg">
+        <section class="doctors-header-section bg-white py-5">
+            <div class="container py-2">
+                <div class="row gy-4 align-items-end justify-content-between">
+                    <div class="col-12 col-lg-7">
+                        <div class="doctors-eyebrow text-uppercase fw-semibold small mb-2">FIND A DOCTOR</div>
+                        <h2 class="doctors-heading display-4 fw-normal text-dark lh-1 mb-0">
+                            Doctors who <strong class="fw-bold">have</strong><br>
+                            <strong class="fw-bold">time this week.</strong>
+                        </h2>
+                    </div>
+                    <div class="col-12 col-lg-auto d-flex align-items-center gap-3">
+                        <a href="#all-doctors" class="all-doctors-link d-inline-flex align-items-center gap-2 text-decoration-none fw-semibold me-1">
+                            <span class="link-dash"><i class="fa-solid fa-arrow-right-long"></i></span>
+                            <span>All Doctors</span>
+                        </a>
+
+                        <div class="d-flex align-items-center gap-2">
+                            <button type="button" class="btn-circle">
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </button>
+                            <button type="button" class="btn-circle">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+
+        <section class="py-4 doctor-carousel-full">
+            <div class="f-carousel f-profile">
+
+                <!-- Thẻ 1: Dr. Emily Carter, MD -->
+                <div class="f-carousel__slide">
+                    <div class="doctor-card card bg-white rounded-4 p-4 text-center h-100 d-flex flex-column">
+                        <div class="doctor-avatar-wrap rounded-circle mx-auto mb-3 p-2">
+                            <img src="https://www.okler.net/previews/framo/1.0.0/assets/media/demos/medical-clinic-1/mc1-doctor-carter.webp" class="w-100 h-100 rounded-circle object-fit-cover" alt="Dr. Emily Carter, MD">
+                        </div>
+                        <h5 class="fw-bold text-dark mb-1 fs-5">Dr. Emily Carter, MD</h5>
+                        <div class="doctor-specialty fw-medium mb-2">Internal Medicine</div>
+                        <div class="text-secondary small mb-4">English, Spanish · Downtown</div>
+                        <div class="mt-auto">
+                            <span class="availability-pill rounded-pill px-3 py-2 d-inline-flex align-items-center gap-2 small fw-semibold">
+                                <span class="dot-wrap rounded-circle d-inline-flex align-items-center justify-content-center">
+                                    <span class="dot-core rounded-circle"></span>
+                                </span>
+                                <span>Next available: Today</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thẻ 2: Dr. Ryan Mitchell, MD -->
+                <div class="f-carousel__slide">
+                    <div class="doctor-card card bg-white rounded-4 p-4 text-center h-100 d-flex flex-column">
+                        <div class="doctor-avatar-wrap rounded-circle mx-auto mb-3 p-2">
+                            <img src="https://www.okler.net/previews/framo/1.0.0/assets/media/demos/medical-clinic-1/mc1-doctor-mitchell.webp" class="w-100 h-100 rounded-circle object-fit-cover" alt="Dr. Ryan Mitchell, MD">
+                        </div>
+                        <h5 class="fw-bold text-dark mb-1 fs-5">Dr. Ryan Mitchell, MD</h5>
+                        <div class="doctor-specialty fw-medium mb-2">Cardiology</div>
+                        <div class="text-secondary small mb-4">English · Worthington</div>
+                        <div class="mt-auto">
+                            <span class="availability-pill rounded-pill px-3 py-2 d-inline-flex align-items-center gap-2 small fw-semibold">
+                                <span class="dot-wrap rounded-circle d-inline-flex align-items-center justify-content-center">
+                                    <span class="dot-core rounded-circle"></span>
+                                </span>
+                                <span>Next available: Tue</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thẻ 3: Dr. Sophie Turner, DO -->
+                <div class="f-carousel__slide">
+                    <div class="doctor-card card bg-white rounded-4 p-4 text-center h-100 d-flex flex-column">
+                        <div class="doctor-avatar-wrap rounded-circle mx-auto mb-3 p-2">
+                            <img src="https://www.okler.net/previews/framo/1.0.0/assets/media/demos/medical-clinic-1/mc1-doctor-turner.webp" class="w-100 h-100 rounded-circle object-fit-cover" alt="Dr. Sophie Turner, DO">
+                        </div>
+                        <h5 class="fw-bold text-dark mb-1 fs-5">Dr. Sophie Turner, DO</h5>
+                        <div class="doctor-specialty fw-medium mb-2">Pediatrics</div>
+                        <div class="text-secondary small mb-4">English, French · Grove City</div>
+                        <div class="mt-auto">
+                            <span class="availability-pill rounded-pill px-3 py-2 d-inline-flex align-items-center gap-2 small fw-semibold">
+                                <span class="dot-wrap rounded-circle d-inline-flex align-items-center justify-content-center">
+                                    <span class="dot-core rounded-circle"></span>
+                                </span>
+                                <span>Next available: Today</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thẻ 4: Dr. Nathan Brooks, MD -->
+                <div class="f-carousel__slide">
+                    <div class="doctor-card card bg-white rounded-4 p-4 text-center h-100 d-flex flex-column">
+                        <div class="doctor-avatar-wrap rounded-circle mx-auto mb-3 p-2">
+                            <img src="https://www.okler.net/previews/framo/1.0.0/assets/media/demos/medical-clinic-1/mc1-doctor-brooks.webp" class="w-100 h-100 rounded-circle object-fit-cover" alt="Dr. Nathan Brooks, MD">
+                        </div>
+                        <h5 class="fw-bold text-dark mb-1 fs-5">Dr. Nathan Brooks, MD</h5>
+                        <div class="doctor-specialty fw-medium mb-2">Orthopedics</div>
+                        <div class="text-secondary small mb-4">English · Downtown</div>
+                        <div class="mt-auto">
+                            <span class="availability-pill rounded-pill px-3 py-2 d-inline-flex align-items-center gap-2 small fw-semibold">
+                                <span class="dot-wrap rounded-circle d-inline-flex align-items-center justify-content-center">
+                                    <span class="dot-core rounded-circle"></span>
+                                </span>
+                                <span>Next available: Wed</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thẻ 5: Dr. Hannah Price, MD -->
+                <div class="f-carousel__slide">
+                    <div class="doctor-card card bg-white rounded-4 p-4 text-center h-100 d-flex flex-column">
+                        <div class="doctor-avatar-wrap rounded-circle mx-auto mb-3 p-2">
+                            <img src="https://www.okler.net/previews/framo/1.0.0/assets/media/demos/medical-clinic-1/mc1-doctor-price.webp" class="w-100 h-100 rounded-circle object-fit-cover" alt="Dr. Hannah Price, MD">
+                        </div>
+                        <h5 class="fw-bold text-dark mb-1 fs-5">Dr. Hannah Price, MD</h5>
+                        <div class="doctor-specialty fw-medium mb-2">Women's Health</div>
+                        <div class="text-secondary small mb-4">English, German · Worthington</div>
+                        <div class="mt-auto">
+                            <span class="availability-pill rounded-pill px-3 py-2 d-inline-flex align-items-center gap-2 small fw-semibold">
+                                <span class="dot-wrap rounded-circle d-inline-flex align-items-center justify-content-center">
+                                    <span class="dot-core rounded-circle"></span>
+                                </span>
+                                <span>Next available: Tue</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thẻ 6: Dr. Daniel Hayes, MD -->
+                <div class="f-carousel__slide">
+                    <div class="doctor-card card bg-white rounded-4 p-4 text-center h-100 d-flex flex-column">
+                        <div class="doctor-avatar-wrap rounded-circle mx-auto mb-3 p-2">
+                            <img src="https://www.okler.net/previews/framo/1.0.0/assets/media/demos/medical-clinic-1/mc1-doctor-hayes.webp" class="w-100 h-100 rounded-circle object-fit-cover" alt="Dr. Daniel Hayes, MD">
+                        </div>
+                        <h5 class="fw-bold text-dark mb-1 fs-5">Dr. Daniel Hayes, MD</h5>
+                        <div class="doctor-specialty fw-medium mb-2">Gastroenterology</div>
+                        <div class="text-secondary small mb-4">English, Spanish · Grove City</div>
+                        <div class="mt-auto">
+                            <span class="availability-pill rounded-pill px-3 py-2 d-inline-flex align-items-center gap-2 small fw-semibold">
+                                <span class="dot-wrap rounded-circle d-inline-flex align-items-center justify-content-center">
+                                    <span class="dot-core rounded-circle"></span>
+                                </span>
+                                <span>Next available: Fri</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+
+    <section class="stats-navy-section text-white py-5">
+        <div class="container py-4">
+            <div class="row gy-4">
+                <div class="col-7">
+                    <div class="stats-eyebrow text-uppercase fw-semibold small mb-3">
+                        FRAMO HEALTH IN NUMBERS
+                    </div>
+                    <h2 class="stats-title display-4 fw-normal text-white lh-1 mb-0">
+                        Big enough for every<br>
+                        specialty. <strong class="fw-bold">Small enough</strong><br>
+                        <strong class="fw-bold">to know your name.</strong>
+                    </h2>
+                </div>
+
+                <div class="col-5">
+                    <p class="stats-desc">
+                        Physician-led in Columbus since 1998, with three clinics and one shared record.
+                    </p>
+                </div>
+            </div>
+            <div class="stats-wave-divider my-4 my-md-5" aria-hidden="true">
+                <svg viewBox="0 0 1200 40" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+                    <path d="M4 18C240 6 420 34 620 26C820 18 990 8 1196 22" stroke="#27c296" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round" />
+                </svg>
+            </div>
+            <div class="row g-4 pt-2 d-flex">
+
+                <div class="col-lg-3">
+                    <div class="stat-number fw-bold lh-1 mb-2">86</div>
+                    <div class="stat-label small">Providers</div>
+                </div>
+
+                <div class="col-lg-3">
+                    <div class="stat-number fw-bold lh-1 mb-2">140,000</div>
+                    <div class="stat-label small">Patient visits a year</div>
+                </div>
+
+                <div class="col-lg-3">
+                    <div class="stat-number fw-bold lh-1 mb-2">12</div>
+                    <div class="stat-label small">Specialties</div>
+                </div>
+
+                <div class="col-lg-3">
+                    <div class="stat-number stat-rating fw-bold lh-1 mb-2">4.8</div>
+                    <div class="stat-label small">Patient rating, of 5</div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <div class="container">
+        <div class="steps-timeline position-relative">
+            <!-- Đường nét đứt uốn lượn (hiển thị từ màn hình lg trở lên) -->
+            <svg class="steps-connector-svg d-none d-lg-block" viewBox="0 0 1200 104" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <!-- Step 1 → Step 2: vòng lên trên -->
+                <path d="M262 52 C 340 0, 460 0, 538 52" stroke="#9eb7dc" stroke-width="1.75" stroke-dasharray="3 6" stroke-linecap="round" vector-effect="non-scaling-stroke" />
+                <!-- Step 2 → Step 3: vòng xuống dưới -->
+                <path d="M662 52 C 740 104, 860 104, 938 52" stroke="#9eb7dc" stroke-width="1.75" stroke-dasharray="3 6" stroke-linecap="round" vector-effect="non-scaling-stroke" />
+            </svg>
+
+            <div class="row g-4 justify-content-center position-relative z-2">
+
+                <!-- STEP 1 -->
+                <div class="col-12 col-md-4 text-center">
+                    <div class="step-badge-outer rounded-circle mx-auto mb-4 d-flex align-items-center justify-content-center">
+                        <div class="step-badge-inner rounded-circle d-flex align-items-center justify-content-center">
+                            <i class="fa-regular fa-calendar-check"></i>
+                        </div>
+                    </div>
+
+                    <div class="step-label text-uppercase fw-semibold small mb-2">STEP 1</div>
+                    <h3 class="h4 fw-bold text-dark mb-2">Book Online or Call</h3>
+                    <p class="text-secondary small mx-auto mb-0" style="max-width: 290px;">
+                        Pick a doctor and a time that suits you, or call any clinic and we book it with you.
+                    </p>
+                </div>
+
+                <!-- STEP 2 -->
+                <div class="col-12 col-md-4 text-center">
+                    <div class="step-badge-outer rounded-circle mx-auto mb-4 d-flex align-items-center justify-content-center">
+                        <div class="step-badge-inner rounded-circle d-flex align-items-center justify-content-center">
+                            <i class="fa-solid fa-stethoscope"></i>
+                        </div>
+                    </div>
+
+                    <div class="step-label text-uppercase fw-semibold small mb-2">STEP 2</div>
+                    <h3 class="h4 fw-bold text-dark mb-2">See Your Doctor</h3>
+                    <p class="text-secondary small mx-auto mb-0" style="max-width: 290px;">
+                        Most visits happen the same week, in person or on video. Sick visits the same day.
+                    </p>
+                </div>
+
+                <!-- STEP 3 -->
+                <div class="col-12 col-md-4 text-center">
+                    <div class="step-badge-outer step-badge-active rounded-circle mx-auto mb-4 d-flex align-items-center justify-content-center">
+                        <div class="step-badge-inner step-badge-inner-active rounded-circle d-flex align-items-center justify-content-center">
+                            <i class="fa-regular fa-comment-dots"></i>
+                        </div>
+                    </div>
+
+                    <div class="step-label text-uppercase fw-semibold small mb-2">STEP 3</div>
+                    <h3 class="h4 fw-bold text-dark mb-2">Follow Up in the Portal</h3>
+                    <p class="text-secondary small mx-auto mb-0" style="max-width: 310px;">
+                        Results, notes and refills land in the patient portal, and you can message your care team.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="body">
+        <section class="telehealth-section py-5">
+            <div class="container py-lg-4">
+                <div class="row align-items-center g-5">
+
+                    <!-- CỘT TRÁI: Ảnh nền + Khung điện thoại video call đè nổi -->
+                    <div class="col-12 col-lg-6">
+                        <div class="telehealth-media position-relative mx-auto">
+                            <!-- Ảnh người dùng trên sofa -->
+                            <img src="https://www.okler.net/previews/framo/1.0.0/assets/media/demos/medical-clinic-1/mc1-telehealth-sofa.webp" alt="Patient sitting on sofa with laptop" class="sofa-photo w-100 rounded-4 object-fit-cover shadow-sm">
+
+                            <!-- Khung điện thoại gọi video -->
+                            <div class="phone-mockup position-absolute rounded-4 overflow-hidden shadow-lg">
+                                <!-- Ảnh bác sĩ trong màn hình gọi -->
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR3IkMYFEINqOaGtCN089kd5FcDfUEZGXq9NbYiHeQsnufSdmjtQ&s=10&ec=122227092" alt="Dr. Claire Dawson on video call" class="doctor-photo w-100 h-100 object-fit-cover">
+
+                                <!-- Thanh thông tin phía trên màn hình điện thoại -->
+                                <div class="phone-top-bar position-absolute top-0 start-0 end-0 p-3 d-flex align-items-center justify-content-between text-white">
+                                    <div class="d-flex align-items-center gap-2 small fw-medium">
+                                        <span class="call-dot rounded-circle"></span>
+                                        <span>Dr. Claire Dawson</span>
+                                    </div>
+                                    <span class="small opacity-75">08:42</span>
+                                </div>
+
+                                <!-- Ô nhỏ góc phải trên -->
+                                <div class="pip-tile position-absolute rounded-3 bg-white text-secondary d-flex align-items-center justify-content-center shadow-sm">
+                                    <i class="bi bi-person-fill fs-5"></i>
+                                </div>
+
+                                <!-- Cụm nút điều khiển cuộc gọi ở đáy -->
+                                <div class="phone-controls position-absolute bottom-0 start-0 end-0 pb-3 d-flex align-items-center justify-content-center gap-3">
+                                    <button type="button" class="ctrl-btn rounded-circle border-0 d-flex align-items-center justify-content-center" aria-label="Mute microphone">
+                                        <i class="bi bi-mic-fill"></i>
+                                    </button>
+                                    <button type="button" class="ctrl-btn rounded-circle border-0 d-flex align-items-center justify-content-center" aria-label="Toggle camera">
+                                        <i class="bi bi-camera-video-fill"></i>
+                                    </button>
+                                    <button type="button" class="ctrl-btn ctrl-end rounded-circle border-0 d-flex align-items-center justify-content-center text-white" aria-label="End call">
+                                        <i class="bi bi-telephone-x-fill"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CỘT PHẢI: Nội dung giới thiệu & CTA -->
+                    <div class="col-12 col-lg-6">
+                        <div class="telehealth-content ps-lg-3">
+                            <div class="telehealth-eyebrow text-uppercase fw-semibold small mb-2">
+                                TELEHEALTH
+                            </div>
+
+                            <h2 class="telehealth-title fw-bold mb-3">
+                                See a doctor<br>from the sofa.
+                            </h2>
+
+                            <p class="telehealth-lead mb-4">
+                                Colds, rashes, refills and follow-ups don't always need a waiting room. Our own doctors see you on video, with your chart open.
+                            </p>
+
+                            <!-- Danh sách 3 lợi ích -->
+                            <div class="d-flex flex-column gap-3 mb-4">
+                                <div class="d-flex align-items-start gap-3">
+                                    <div class="feature-icon rounded-circle d-flex align-items-center justify-content-center flex-shrink-0 mt-1">
+                                        <i class="bi bi-clock"></i>
+                                    </div>
+                                    <div>
+                                        <div class="fw-bold text-dark">Same-day video visits</div>
+                                        <div class="small text-secondary">Book in the morning, talk by afternoon.</div>
+                                    </div>
+                                </div>
+
+                                <div class="d-flex align-items-start gap-3">
+                                    <div class="feature-icon rounded-circle d-flex align-items-center justify-content-center flex-shrink-0 mt-1">
+                                        <i class="bi bi-currency-dollar"></i>
+                                    </div>
+                                    <div>
+                                        <div class="fw-bold text-dark">Billed to your plan, or self-pay</div>
+                                        <div class="small text-secondary">Most major plans cover video visits.</div>
+                                    </div>
+                                </div>
+
+                                <div class="d-flex align-items-start gap-3">
+                                    <div class="feature-icon rounded-circle d-flex align-items-center justify-content-center flex-shrink-0 mt-1">
+                                        <i class="bi bi-prescription2"></i>
+                                    </div>
+                                    <div>
+                                        <div class="fw-bold text-dark">Prescriptions sent to your pharmacy</div>
+                                        <div class="small text-secondary">Plus a visit summary in the portal.</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Nút hành động chính -->
+                            <a href="#" class="btn btn-telehealth px-4 py-2 fw-semibold rounded-3">
+                                Start a Video Visit
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </div>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.umd.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            document.querySelectorAll(".f-carousel.f-profile").forEach(function (el) {
+                Carousel(el, {
+                    center: false,
+                    dragFree: true,
+                    infinite: false,
+                    transition: "slide",
+                    Arrows: false,
+                    Dots: false
+                }).init();
+            });
+        });
+    </script>
 </body>
+
+
+</html>
