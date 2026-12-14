@@ -1,0 +1,21 @@
+
+
+
+
+
+
+
+
+
+.link-carousel .img {
+    max-width: 100%;
+}
+
+
+
+
+#myCarousel {
+    --f-carousel-slide-width: 100%;
+
+
+}
