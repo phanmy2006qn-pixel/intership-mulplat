@@ -1,0 +1,18 @@
+.head .bg-body {
+    background-color: #072e55;
+}
+
+.sticky-top {
+   position: sticky;
+
+}
+
+.nav-item-list {
+    padding: 0 20px;
+}
+
+.body {
+    background-color: rgb(145, 191, 235);
+    padding-top: 30px;
+}
+
