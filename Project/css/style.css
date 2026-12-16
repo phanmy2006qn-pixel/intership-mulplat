@@ -10,6 +10,7 @@
 .head a:hover {
     text-decoration: underline !important;
 }
+
 .sticky-top {
     position: sticky;
     padding: 30px;
@@ -111,7 +112,7 @@ p {
     width: 100%;
     height: 500px;
     object-fit: cover;
- align-items: 
+    align-items:
 
 }
 
@@ -168,126 +169,126 @@ p {
 
 
 
-  .doctor-carousel-full {
+.doctor-carousel-full {
     width: 100%;
     max-width: 100%;
     padding-left: 16px;
     padding-right: 16px;
     box-sizing: border-box;
-  }
+}
 
-  .f-profile .f-carousel__viewport {
+.f-profile .f-carousel__viewport {
     overflow: hidden;
-  }
+}
 
 
-  .f-profile .f-carousel__slide {
+.f-profile .f-carousel__slide {
     width: 100%;
     padding: 8px;
     box-sizing: border-box;
-  }
+}
 
-  @media (min-width: 576px) {
+@media (min-width: 576px) {
     .f-profile .f-carousel__slide {
-      width: 50%;
+        width: 50%;
     }
-  }
+}
 
-  @media (min-width: 992px) {
+@media (min-width: 992px) {
     .f-profile .f-carousel__slide {
-      width: 25%;
+        width: 25%;
     }
-  }
+}
 
-  @media (min-width: 1400px) {
+@media (min-width: 1400px) {
     .f-profile .f-carousel__slide {
-      width: 16.666%; 
+        width: 16.666%;
     }
-  }
+}
 
 
-  .doctor-card {
+.doctor-card {
     border: 1px solid #e5e9f0;
     box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
-  }
+}
 
-  .doctor-card:hover {
+.doctor-card:hover {
     transform: translateY(-3px);
     box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
-  }
+}
 
-  .doctor-avatar-wrap {
+.doctor-avatar-wrap {
     width: 112px;
     height: 112px;
     background-color: #eef4fb;
     border: 1px solid #dce7f5;
-  }
+}
 
-  .doctor-specialty {
+.doctor-specialty {
     color: #2563eb;
     font-size: 0.95rem;
-  }
+}
 
-  .availability-pill {
+.availability-pill {
     background-color: #eef9f5;
     color: #0f766e;
-  }
+}
 
-  .dot-wrap {
+.dot-wrap {
     width: 14px;
     height: 14px;
     background-color: rgba(16, 185, 129, 0.2);
-  }
+}
 
-  .dot-core {
+.dot-core {
     width: 7px;
     height: 7px;
     background-color: #10b981;
-  }
+}
 
-  
-  .stats-navy-section {
-  background: radial-gradient(circle at 85% 20%, #132c54 0%, #091830 55%, #071326 100%);
-  padding: 100px 0!important;
+
+.stats-navy-section {
+    background: radial-gradient(circle at 85% 20%, #132c54 0%, #091830 55%, #071326 100%);
+    padding: 100px 0 !important;
 }
 
 .stats-eyebrow {
-  letter-spacing: 0.14em;
-  color: #6ea8fe;
+    letter-spacing: 0.14em;
+    color: #6ea8fe;
 }
 
 .stats-title {
-  letter-spacing: -0.02em;
+    letter-spacing: -0.02em;
 }
 
 .stats-desc {
-  color: #cbd5e1;
-  font-size: 1.05rem;
-  line-height: 1.55;
-  text-align: left;
-margin-top: 0!important;
+    color: #cbd5e1;
+    font-size: 1.05rem;
+    line-height: 1.55;
+    text-align: left;
+    margin-top: 0 !important;
 }
 
 .stats-wave-divider svg {
-  width: 100%;
-  height: 36px;
-  display: block;
+    width: 100%;
+    height: 36px;
+    display: block;
 }
 
 .stat-number {
-  font-size: clamp(2.5rem, 4.2vw, 3.75rem);
-  letter-spacing: -0.03em;
-  color: #ffffff;
+    font-size: clamp(2.5rem, 4.2vw, 3.75rem);
+    letter-spacing: -0.03em;
+    color: #ffffff;
 }
 
 .stat-rating {
-  color: #26c296;
+    color: #26c296;
 }
 
 .stat-label {
-  color: #94a3b8;
-  font-size: 0.92rem;
+    color: #94a3b8;
+    font-size: 0.92rem;
 }
 
 .steps-timeline {
@@ -296,10 +297,12 @@ margin-top: 0!important;
 
 .steps-connector-svg {
     position: absolute;
-    top: 90px;              /* bằng padding-top của .steps-timeline */
+    top: 90px;
+    /* bằng padding-top của .steps-timeline */
     left: 0;
     width: 100%;
-    height: 104px;          /* bằng chiều cao badge */
+    height: 104px;
+    /* bằng chiều cao badge */
     pointer-events: none;
     z-index: 1;
 }
@@ -337,7 +340,8 @@ margin-top: 0!important;
 /* Cột trái */
 .telehealth-media {
     max-width: 540px;
-    padding-right: 48px; /* Chừa khoảng để điện thoại nhô sang phải giống mẫu */
+    padding-right: 48px;
+    /* Chừa khoảng để điện thoại nhô sang phải giống mẫu */
 }
 
 .sofa-photo {
@@ -441,7 +445,6 @@ margin-top: 0!important;
     color: #ffffff;
 }
 
-/* Mobile chỉnh gọn lại cho không bị tràn ngang */
 @media (max-width: 575.98px) {
     .telehealth-media {
         padding-right: 0;
@@ -458,4 +461,321 @@ margin-top: 0!important;
         right: 12px;
         bottom: 0;
     }
+}
+
+.insurance-section {
+    background-color: #0e1e38;
+    padding: 5rem 0;
+    color: #ffffff;
+}
+
+.insurance-section .eyebrow-text {
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    color: #94a3b8;
+}
+
+.insurance-section .section-title {
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+}
+
+.insurance-section .section-desc {
+    color: #cbd5e1;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    max-width: 440px;
+}
+
+.insurance-section .badge-wrapper {
+    max-width: 480px;
+}
+
+/* Các thẻ pill bảo hiểm */
+.insurance-section .insurance-badge {
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: #f8fafc;
+    font-size: 0.875rem;
+    font-weight: 500;
+    padding: 0.55rem 1.1rem;
+    border-radius: 50rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.insurance-section .insurance-badge i {
+    color: #2dd4bf;
+    font-size: 0.9rem;
+}
+
+/* Link Check Your Coverage */
+.insurance-section .coverage-link {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    transition: opacity 0.2s ease;
+}
+
+.insurance-section .coverage-link:hover {
+    color: #ffffff;
+    opacity: 0.8;
+}
+
+.insurance-section .coverage-link::before {
+    content: "";
+    display: inline-block;
+    width: 18px;
+    height: 1.5px;
+    background-color: #94a3b8;
+}
+
+/* Khung bảng giá bên phải */
+.insurance-section .price-card {
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 1.25rem;
+    padding: 2.25rem;
+}
+
+.insurance-section .price-date {
+    color: #94a3b8;
+}
+
+.insurance-section .price-row {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 1rem 0;
+}
+
+.insurance-section .price-service {
+    color: #cbd5e1;
+    font-size: 0.95rem;
+}
+
+.insurance-section .price-amount {
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.insurance-section .disclaimer-text {
+    color: #94a3b8;
+    font-size: 0.825rem;
+    line-height: 1.5;
+}
+
+.insurance-section .disclaimer-icon {
+    color: #2dd4bf;
+    font-size: 0.95rem;
+    margin-top: 2px;
+}
+
+.bg-circle {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: white;
+    text-align: center;
+}
+
+.text-size {
+    font-size: 20px;
+}
+
+.telehealth {
+    text-align: left;
+}
+
+.stat-label {
+    text-align: center;
+}
+
+.small-text {
+    text-align: left;
+    font-size: 15px;
+}
+
+.patient-stories-section {
+    background-color: #ffffff;
+}
+
+.patient-stories-section .eyebrow-text {
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    color: #3b6ea5;
+}
+
+.patient-stories-section .section-title {
+    font-size: clamp(2.25rem, 3.8vw, 3.25rem);
+    color: #0e1e38;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+}
+
+/* Đẩy cột phải xuống thấp hơn cột trái trên màn hình lớn */
+@media (min-width: 992px) {
+    .patient-stories-section .story-col-offset {
+        margin-top: 5.5rem;
+    }
+}
+
+/* Khung chứa ảnh */
+.patient-stories-section .story-img-wrapper {
+    width: 92%;
+    border-radius: 1.25rem;
+    overflow: hidden;
+}
+
+.patient-stories-section .story-img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Hộp trích dẫn màu xanh đè lên góc dưới bên phải của ảnh */
+.patient-stories-section .story-quote-box {
+    position: relative;
+    z-index: 2;
+    background-color: #164e96;
+    color: #ffffff;
+    border-radius: 1.25rem;
+    padding: 2rem 2.25rem;
+    width: 92%;
+    margin-left: auto;
+    margin-top: -5rem;
+    /* Kéo đè lên phần dưới bức ảnh */
+    box-shadow: 0 12px 30px rgba(14, 30, 56, 0.12);
+}
+
+.patient-stories-section .story-quote {
+    font-size: 1.05rem;
+    line-height: 1.55;
+    color: #f8fafc;
+}
+
+.patient-stories-section .story-author {
+    font-size: 0.85rem;
+    color: #cbd5e1;
+}
+
+/* Tối ưu lại độ đè trên màn hình điện thoại nhỏ */
+@media (max-width: 575.98px) {
+
+    .patient-stories-section .story-img-wrapper,
+    .patient-stories-section .story-quote-box {
+        width: 95%;
+    }
+
+    .patient-stories-section .story-img {
+        height: 260px;
+    }
+
+    .patient-stories-section .story-quote-box {
+        padding: 1.5rem;
+        margin-top: -3.5rem;
+    }
+}
+
+.text-style,
+.text-style h2,
+.text-style p,
+.text-style blockquote {
+    text-align: left;
+    font-size: 15px;
+}
+
+.health-library-section {
+  background-color: #ffffff;
+}
+
+.health-library-section .eyebrow-text {
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  color: #3b6ea5;
+}
+
+.health-library-section .section-title {
+  font-size: clamp(2.25rem, 3.8vw, 3.25rem);
+  color: #0e1e38;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+/* Nút All Articles bên phải */
+.health-library-section .btn-outline-library {
+  color: #164e96;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.65rem;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  background-color: transparent;
+  transition: all 0.2s ease;
+}
+
+.health-library-section .btn-outline-library:hover {
+  background-color: #164e96;
+  border-color: #164e96;
+  color: #ffffff;
+}
+
+/* Khung ảnh bài viết bo góc */
+.health-library-section .article-img-wrapper {
+  border-radius: 1rem;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+}
+
+.health-library-section .article-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.health-library-section .article-card:hover .article-img {
+  transform: scale(1.04);
+}
+
+/* Chuyên mục nhỏ (Cardiology, Orthopedics...) */
+.health-library-section .article-category {
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  color: #3b6ea5;
+}
+
+/* Tiêu đề bài viết */
+.health-library-section .article-title {
+  font-size: 1.125rem;
+  line-height: 1.4;
+  color: #0e1e38;
+  transition: color 0.2s ease;
+}
+
+/* Hiệu ứng đổi sang màu xanh dương khi hover (giống bài đầu tiên trong ảnh) */
+.health-library-section .article-card:hover .article-title,
+.health-library-section .article-title.active-title {
+  color: #164e96;
+}
+
+/* Dòng bác sĩ kiểm duyệt & ngày tháng */
+.health-library-section .article-meta {
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+/* Quy tắc căn trái cho .text-style */
+.health-library-section .text-style,
+.health-library-section .text-style h2,
+.health-library-section .text-style h3,
+.health-library-section .text-style p {
+  text-align: left !important;
 }
