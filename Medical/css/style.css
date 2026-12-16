@@ -209,3 +209,8 @@ h2 {
     text-align: right;
     
 }
+
+.card-desc {
+    background-color: white;
+    padding: 20px;
+}
