@@ -24,7 +24,7 @@
 
 .body {
     background-color: #e2ebf7;
-    padding-top: 100px;
+    padding: 100px;
 }
 
 .small-text-body {
@@ -55,7 +55,7 @@ h1 {
 
 p {
     font-size: 20px;
-    text-align: center;
+    text-align: right;
 }
 
 .style-btn {
@@ -112,10 +112,13 @@ p {
     font-weight: 1000;
 }
 
-.text-desc {
+div.text-desc,
+p.text-desc {
+    display: flex;
     justify-content: center;
     padding-top: 30px;
     padding-bottom: 50px;
+    text-align: center;
 }
 
 .card-img-overlay {
@@ -133,8 +136,9 @@ p {
 .card {
     border-radius: 50px;
     overflow: hidden;
-    height: 100%;
+    height: 420px;
     width: 100%;
+    margin-top: 20px;
 }
 
 .text-img {
@@ -183,6 +187,7 @@ p {
 
 .bg {
     background-color: white;
+    padding: 100px;
 }
 
 .feature-card {
@@ -203,14 +208,54 @@ h2 {
 .btn {
     border: 1px solid rgb(24, 24, 78);
     color: rgb(24, 24, 78);
+    display: flex;
+    justify-content: end;
 }
 
 .right-style {
-    text-align: right;
-    
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
 }
 
 .card-desc {
     background-color: white;
     padding: 20px;
+    line-height: 2;
+    font-size: 20px;
+    margin-top: 20px;
+    border-radius: 20px;
+}
+
+.icon-text {
+    color: #03172c;
+    font-size: 20px;
+}
+
+.btn-arrow:link,
+.btn-arrow:hover {
+    text-decoration: underline;
+}
+
+.btn-break {
+    overflow: hidden;
+}
+
+.line-btn {
+    border: 1px solid rgb(24, 24, 78);
+    width: 20px;
+    height: 1px;
+    margin-bottom: 20px;
+   place-self: center;
+}
+
+.round-icon {
+    display: grid;
+    font-size: 20px;
+    border: 1px solid #03172c;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    text-align: center;
+    place-items: center;
 }
