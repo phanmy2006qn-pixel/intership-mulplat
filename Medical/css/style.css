@@ -116,11 +116,12 @@ div.text-desc,
 p.text-desc {
     display: flex;
     justify-content: center;
-    padding-top: 30px;
-    padding-bottom: 50px;
     text-align: center;
 }
 
+.desc-center {
+    padding: 30px 0;
+}
 .card-img-overlay {
     display: flex;
     background-color: white;
@@ -246,7 +247,7 @@ h2 {
     width: 20px;
     height: 1px;
     margin-bottom: 20px;
-   place-self: center;
+    place-self: center;
 }
 
 .round-icon {
@@ -258,4 +259,85 @@ h2 {
     border-radius: 50%;
     text-align: center;
     place-items: center;
+}
+
+.f-profile .f-carousel__viewport {
+    overflow: hidden;
+}
+
+.f-profile .f-carousel__slide {
+    --f-carousel-item: 6;
+}
+
+.f-profile {
+    --f-carousel-item: 6;
+    --f-carousel-gap: 20px;
+    --f-carousel-slide-width: calc((100% - (var(--f-carousel-gap) * (var(--f-carousel-item) - 1))) / var(--f-carousel-item));
+}
+
+.card-img-top {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.card-profile {
+    margin-top: 30px;
+    height: auto;
+    max-width: 500px;
+    width: 100%;
+    border: solid 1px black;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    line-height: 2;
+}
+
+.card-img-top {
+    border: 5px solid #acd7ff;
+}
+
+.card-body {
+    padding-top: 20px;
+}
+
+.text {
+    display: flex;
+    gap: 1px;
+    align-items: center;
+}
+
+.card-text {
+    text-align: center;
+}
+
+.text {
+    background-color: #e2ebf7;
+    padding: 4px 10px;
+    border-radius: 50px;
+}
+
+.different-bg {
+    background-color: #03172c;
+    padding: 100px;
+}
+
+.white-text {
+    color: white;
+}
+
+.line-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 4;
+}
+
+.item-number {
+    font-size: 80px;
+    font-weight: 800;
+}
+
+.green {
+    color: #208b6b;
 }
